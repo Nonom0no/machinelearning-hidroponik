@@ -1,0 +1,14 @@
+{
+    "name": "service-a-gateway",
+    "version": "1.0.0",
+    "description": "API Gateway Node.js dengan Rate Limiting",
+    "main": "server.js",
+    "scripts": {
+        "start": "nodemon server.js"
+    },
+    "dependencies": {
+        "express": "^4.19.2",
+        "express-rate-limit": "^7.3.1",
+        "node-fetch": "^2.7.0"
+    }
+}
